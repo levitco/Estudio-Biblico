@@ -1,0 +1,1 @@
+"2 Los reyes de la tierra se sublevan, los príncipes a una se alían en contra de Yahvé y su Ungido:" [[Sal 2,3]]

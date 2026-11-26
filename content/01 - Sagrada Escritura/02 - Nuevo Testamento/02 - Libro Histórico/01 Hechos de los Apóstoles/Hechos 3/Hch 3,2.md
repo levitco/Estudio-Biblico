@@ -1,0 +1,1 @@
+"2 Estaba allí un hombre tullido desde su nacimiento, al que llevaban y ponían todos los días junto a la puerta del Templo llamada Hermosa para que pidiera limosna a los que entraban en el Templo." [[Hch 3,3]]

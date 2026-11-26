@@ -1,0 +1,1 @@
+"1 Pedro y Juan subían al Templo para la oración de la hora de nona." [[Hch 3,2]]

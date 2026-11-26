@@ -1,0 +1,1 @@
+"5 Después les habla irritado, los espanta lleno de cólera:" [[Sal 2,6]]

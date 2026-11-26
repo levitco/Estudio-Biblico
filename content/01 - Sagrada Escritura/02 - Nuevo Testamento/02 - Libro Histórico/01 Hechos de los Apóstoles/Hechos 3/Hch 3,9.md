@@ -1,0 +1,1 @@
+"9 Todo el pueblo le vio cómo andaba y alababa a Dios;" [[Hch 3,10]]

@@ -1,0 +1,1 @@
+"3 "Rompamos sus cadenas, sacudámonos sus riendas"." [[Sal 2,4]]

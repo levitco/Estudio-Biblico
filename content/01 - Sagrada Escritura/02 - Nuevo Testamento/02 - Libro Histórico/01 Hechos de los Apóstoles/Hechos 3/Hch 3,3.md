@@ -1,0 +1,1 @@
+"3 Éste, al ver a Pedro y a Juan que iban a entrar en el Templo, les pidió una limosna." [[Hch 3,4]]

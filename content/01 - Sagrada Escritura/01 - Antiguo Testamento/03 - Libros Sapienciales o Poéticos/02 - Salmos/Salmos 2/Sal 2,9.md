@@ -1,0 +1,1 @@
+"9 los machacarás con cetro de hierro, los pulverizarás como vasija de barro"." [[Sal 2,10]]

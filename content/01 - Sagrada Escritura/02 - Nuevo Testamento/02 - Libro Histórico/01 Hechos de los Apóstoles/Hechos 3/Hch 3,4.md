@@ -1,0 +1,1 @@
+"4 Pedro, fijando en él la mirada juntamente con Juan, le dijo: "Míranos"." [[Hch 3,5]]

@@ -1,0 +1,1 @@
+"1 ¿Por qué se amotinan las naciones y los pueblos conspiran en vano?" [[Sal 2,2]]

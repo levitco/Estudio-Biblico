@@ -1,0 +1,1 @@
+"7 Haré público el decreto de Yahvé: Él me ha dicho: "Tú eres mi hijo, hoy te he engendrado." [[Sal 2,8]]

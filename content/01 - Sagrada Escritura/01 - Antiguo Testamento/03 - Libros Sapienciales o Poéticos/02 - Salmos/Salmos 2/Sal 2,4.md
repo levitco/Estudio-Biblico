@@ -1,0 +1,1 @@
+"4 El que habita en el cielo se ríe, Yahvé se burla de ellos." [[Sal 2,5]]

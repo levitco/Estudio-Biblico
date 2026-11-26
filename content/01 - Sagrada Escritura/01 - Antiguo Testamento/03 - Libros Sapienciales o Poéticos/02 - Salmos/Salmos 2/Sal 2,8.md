@@ -1,0 +1,1 @@
+"8 Si me lo pides, te daré en herencia las naciones, en propiedad la inmensidad de la tierra;" [[Sal 2,9]]

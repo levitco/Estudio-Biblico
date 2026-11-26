@@ -1,0 +1,1 @@
+"5 Él les miraba con fijeza esperando recibir algo de ellos." [[Hch 3,6]]

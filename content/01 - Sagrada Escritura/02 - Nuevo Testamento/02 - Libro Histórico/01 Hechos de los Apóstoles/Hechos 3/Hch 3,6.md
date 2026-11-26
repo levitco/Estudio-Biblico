@@ -1,0 +1,1 @@
+"6 Pedro le dijo: "No tengo plata ni oro; pero lo que tengo, te lo doy: En nombre de Jesucristo, el Nazoreo, echa a andar."" [[Hch 3,7]]

@@ -1,0 +1,1 @@
+"8 y de un salto se puso en pie y andaba. Entró con ellos en el Templo andando, saltando y alabando a Dios." [[Hch 3,9]]

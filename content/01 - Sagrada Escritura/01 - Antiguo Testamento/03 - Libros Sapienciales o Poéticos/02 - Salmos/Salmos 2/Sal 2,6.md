@@ -1,0 +1,1 @@
+"6 "Yo mismo he consagrado a mi rey, en Sión, mi monte santo"." [[Sal 2,7]]

@@ -1,0 +1,1 @@
+"7 Y tomándole de la mano derecha le levantó. Al instante sus pies y tobillos cobraron fuerza" [[Hch 3,8]]
