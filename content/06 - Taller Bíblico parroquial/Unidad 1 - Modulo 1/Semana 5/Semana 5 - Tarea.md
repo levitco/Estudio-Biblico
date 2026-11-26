@@ -1,45 +1,50 @@
-####  Preguntas de Reflexión 
+#### Preguntas de Reflexión
 
-**1: ¿Qué es la biblia?**
+**1. ¿Qué es la Biblia?**
+- 2 Tim 3,16-17
+- 2 Pe 1,20-21
 
-- 2 Tim 3,16-17 - 2 Pe 1,20-21
+La Biblia (del griego *ta biblia*, "los libros") es una colección de **73 libros** inspirados por Dios donde se cuenta la historia de la salvación. Para los creyentes es la Palabra de Dios puesta por escrito, o sea, la forma en que Dios nos habla para darse a conocer y mostrarnos su plan. También se le llama Sagradas Escrituras y se divide en dos partes:
+- **Antiguo Testamento (46 libros):** recoge la promesa y la alianza con Israel.
+- **Nuevo Testamento (27 libros):** lleva esa revelación a su plenitud en Cristo y su Iglesia.
 
-La **Biblia** (del griego _ta biblia_, "los libros") es el conjunto de **73 libros** inspirados por Dios que narran la **Historia de la salvación**. En su sentido religioso, es la **Palabra de Dios** escrita mediante la cual el Creador se comunica con la humanidad para manifestar su plan divino y conducirnos al encuentro con Él. También recibe el nombre de **Sagradas Escrituras** o **Libros Santos**. Se compone del **Antiguo Testamento** (46 libros), que abarca la promesa y la alianza con Israel, y el **Nuevo Testamento** (27 libros), que plenifica la **Revelación** en Cristo y su Iglesia. Más que un texto informativo o un rito externo, la Escritura busca interpelar la **Actitud interior** del creyente para generar fe, conversión y vida eterna [[2 Tim 3,16|2 Timoteo 3,16-17]].
+No es solo un libro para acumular datos; busca tocar nuestra actitud interior para despertar la fe y ayudarnos a cambiar de vida ([[2 Tim 3,16|2 Timoteo 3,16-17]]).
 
-**2: ¿Quiénes son los protagonistas de la biblia?**
+**2. ¿Quiénes son los protagonistas de la Biblia?**
+- Éx 6,6-7
+- 1 Pe 2,9-10
 
-- Éx 6,6-7 - 1 Pe 2,9-10
+Los dos grandes protagonistas son **Dios y su pueblo**. Dios es quien toma la iniciativa, habla y actúa para salvarnos; el pueblo es la comunidad que escucha su voz y decide responderle desde su actitud interior. En el Antiguo Testamento, Dios se vale de personas como Abraham, Moisés, David y los profetas para guiar a Israel en la alianza ([[Éx 6,6|Éxodo 6,6-7]]). Ya en el Nuevo Testamento, todo llega a su cumbre en Jesús, y figuras como María y los apóstoles muestran cómo responde este nuevo pueblo ([[1 Pe 2,9|1 Pedro 2,9-10]]): "Pero vosotros sois linaje elegido, sacerdocio real, nación santa, pueblo adquirido" ([[1 Pe 2,9|1 Pedro 2,9]]).
 
-Los protagonistas principales del Libro Sagrado son **Dios** y su **Pueblo**. **Dios** es el actor principal que toma la iniciativa, habla y actúa realizando la **Historia de la salvación**; el **Pueblo** es la comunidad de creyentes interpelada a escuchar su voz, transformar su **Actitud interior** y vivir conforme al proyecto divino. En el Antiguo Testamento, Dios llama a mediadores como Abraham, Moisés, David y los profetas para guiar a su pueblo en la Alianza [[Éx 6,6|Éxodo 6,6-7]]. En el Nuevo Testamento, la promesa alcanza su plenitud en Cristo, y figuras como la Virgen María, los apóstoles y los discípulos encarnan la respuesta del nuevo pueblo que acoge la gracia [[1 Pe 2,9|1 Pedro 2,9-10]]: "**...vosotros sois linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios...**" [[1 Pe 2,9|1 Pedro 2,9]].
+**3. ¿Cuál es el contenido global de la Sagrada Escritura?**
+- Heb 1,1-2
+- Rm 15,4
 
-**3: ¿Cuál es el contenido de la global de la sagrada escritura?**
+Toda la Biblia gira alrededor de un mismo tema: **la historia de la salvación** y cómo responde el ser humano ante ella. Cuenta cómo Dios interviene en el tiempo para salvarnos, incluso cuando las personas le fallan o lo rechazan. En el Antiguo Testamento vemos la formación de Israel y las promesas anunciadas por los profetas ([[Rm 15,4|Romanos 15,4]]), mientras que en el Nuevo Testamento esa revelación llega a su punto máximo en Jesús, en lo que hizo y enseñó ([[Heb 1,1|Hebreos 1,1-2]]). Al final, todo esto apunta a que vivamos la obediencia a la Palabra en lo concreto, no como una simple costumbre externa.
 
-- Heb 1,1-2 - Rm 15,4
-
-La **Sagrada Escritura** contiene la **Historia de la salvación** y la respuesta que el ser humano da a Dios. Narra las intervenciones salvíficas del Creador en el tiempo, mostrando tanto la colaboración libre de las personas como su infidelidad y rechazo; no obstante, Dios continúa ofreciendo generosamente la salvación. En el Antiguo Testamento, el contenido abarca la formación del pueblo y las promesas dadas por medio de los profetas [[Rm 15,4|Romanos 15,4]]. En el Nuevo Testamento, la **Revelación** llega a su plenitud en la persona, enseñanza y obras de Jesucristo [[Heb 1,1|Hebreos 1,1-2]]. La Escritura no busca el mero conocimiento intelectual ni el cumplimiento de un rito externo, sino interpelar la **Actitud interior** del creyente para transformarlo mediante la **Obediencia a la Palabra**.
 #### Lecturas Selectas
-##### Algunas características de la palabra de Dios
+##### Algunas características de la Palabra de Dios
 
-### La permanencia eterna de la Palabra de Dios
+### La Palabra de Dios dura para siempre
+- Is 40,6-8
+- 1 Pe 1,24-25
 
-- **Is 40,6-8**  - 1 Pe 1,24-25
+Aquí Isaías compara lo frágil que es la vida humana con lo firme que es lo que Dios dice. Mientras todo lo nuestro pasa rápido como el pasto que se seca, la Palabra de Dios se mantiene intacta pase lo que pase ([[Is 40,6|Isaías 40,6-8]]). En el Nuevo Testamento, Pedro retoma esta misma idea para recordarnos que nuestra fe tiene que apoyarse en esa verdad que no caduca ([[1 Pe 1,24|1 Pedro 1,24-25]]): "se seca la hierba y cae la flor; pero la palabra del Señor permanece eternamente".
 
-El profeta contrapone la caducidad de la condición humana con la solidez de la **Revelación** divina. Mientras la existencia terrena es efímera como la hierba que se seca y la flor que se marchita, la **Palabra de Dios** permanece inalterable frente al paso del tiempo y las seguridades del rito externo [[Is 40,6|Isaías 40,6-8]]. En el Nuevo Testamento, San Pedro aplica esta verdad al Evangelio, enseñando que la **Actitud interior** del creyente debe fundamentarse en la verdad que no pasa [[1 Pe 1,24|1 Pedro 1,24-25]]: "**...se seca la hierba, y la flor se cae; mas la palabra del Señor permanece para siempre**".
+### La Palabra de Dios es la espada del Espíritu
+- Ef 6,17
+- Is 59,17
 
-### La Palabra de Dios como espada del Espíritu
+Para mantenernos firmes en la fe no basta con cumplir por fuera; hace falta estar atentos por dentro. Ya en [[Is 59,17|Isaías 59,17]] aparece Dios poniéndose la salvación como casco para defender a su pueblo. Pablo toma esa imagen de batalla y la lleva a nuestra vida diaria, dejando claro que el Espíritu Santo nos da la Escritura para cuidar la mente y el corazón: "Tomad, también, el yelmo de la salvación y la espada del Espíritu, que es la Palabra de Dios" ([[Ef 6,17|Efesios 6,17]]).
 
-- **Ef 6,17** - Is 59,17
+### La Palabra de Dios conoce lo que hay en nuestro corazón
+- Heb 4,12-13
+- Is 55,10-11
 
-En la vida cristiana, la protección contra el mal no proviene de un rito externo, sino de una **Actitud interior** vigilante y revestida de la gracia. En el Antiguo Testamento, el Señor asume la salvación como casco para defender a su pueblo en la justicia [[Is 59,17|Isaías 59,17]]. San Pablo retoma esta imagen bélica en clave espiritual, enseñando que la **Palabra de Dios** es la única arma defensiva y ofensiva entregada por el **Espíritu Santo** para custodiar la mente y penetrar el corazón ante el combate de la fe: "**Tomad también el yelmo de la salvación y la espada del Espíritu, que es la palabra de Dios**" [[Ef 6,17|Efesios 6,17]].
-
-### La Palabra de Dios discernidora del corazón
-
-- **Heb 4,12-13** - Is 55,10-11
-
-En el Antiguo Testamento, el Señor revela que su mensaje no vuelve a Él vacío, sino que cumple eficazmente el propósito salvífico para el cual fue enviado [[Is 55,10|Isaías 55,10-11]]. En la teología apostólica, esta eficacia divina se manifiesta en el examen profundo del ser humano, donde la **Palabra de Dios** trasciende el mero rito externo para escudriñar la **Actitud interior** y las intenciones más íntimas del corazón. Nada puede ocultarse ante la presencia del Creador, pues la **Revelación** desenmascara toda apariencia y exige una respuesta sincera de conversión: "**Porque la palabra de Dios es viva y eficaz, y más cortante que toda espada de dos filos; y penetra hasta partir el alma y el espíritu... y discierne los pensamientos y las intenciones del corazón.**" [[Heb 4,12|Hebreos 4,12-13]].
+En [[Is 55,10|Isaías 55,10-11]] Dios asegura que su palabra nunca regresa vacía, sino que siempre cumple lo que él quiere. La carta a los Hebreos lleva esto más a fondo: la Escritura no se queda en la superficie, sino que revisa nuestras verdaderas intenciones y quita cualquier careta. Ante Dios no se puede fingir: "Ciertamente, es viva la Palabra de Dios y eficaz, y más cortante que espada alguna de dos filos. Penetra hasta las fronteras entre el alma y el espíritu, hasta las junturas y médulas; y escruta los sentimientos y pensamientos del corazón" ([[Heb 4,12|Hebreos 4,12-13]]).
 
 ### La Palabra de Dios no está encadenada
+- 2 Tim 2,8-9
+- 2 Sm 7,12-13
 
-- **2 Tim 2,8-9** - 2 Sm 7,12-13
-
-En la **Historia de la salvación**, Dios cumple sus promesas mesiánicas formuladas a la estirpe de David en la persona de Jesucristo [[2 Sm 7,12|2 Samuel 7,12-13]]. San Pablo recuerda que el núcleo del Evangelio trasciende todo rito externo y toda persecución humana: aunque el creyente sufra cadenas por la **Revelación**, la verdad divina permanece libre y activa. La **Actitud interior** de fe se sostiene en la victoria del Señor resucitado, reconociendo que el avance del Reino no puede ser frenado por los condicionamientos del mundo [[2 Tim 2,8|2 Timoteo 2,8-9]]: "**Acuérdate de Jesucristo, resucitado de entre los muertos, del linaje de David... por el cual sufro hasta llevar cadenas como un malhechor; pero la palabra de Dios no está encadenada.**"
+Dios cumple en Jesús las promesas que le había hecho a la familia de David ([[2 Sm 7,12|2 Samuel 7,12-13]]). A partir de ahí, Pablo recuerda que, por más problemas o persecuciones que haya, nadie puede frenar el mensaje de Cristo. Incluso estando preso, lo tiene claro: "Acuérdate de Jesucristo, resucitado de entre los muertos, descendiente de David, según mi Evangelio; por él estoy sufriendo hasta llevar cadenas como un malhechor; pero la Palabra de Dios no está encadenada" ([[2 Tim 2,8|2 Timoteo 2,8-9]]).

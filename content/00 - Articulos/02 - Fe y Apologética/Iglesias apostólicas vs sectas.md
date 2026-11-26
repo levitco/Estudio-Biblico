@@ -1,82 +1,81 @@
-
 # El Juicio de la Historia: Por Qué Tu Pastor No Tiene Autoridad Bíblica ni Sucesión
 
-#Pendiente 
+#Pendiente
 
-###  **Sucesión Apostólica** 
+### La sucesión apostólica: el oficio sigue después de los Apóstoles
 
-- **Sustento Bíblico:** [[Hch 1|Hechos 1:20-26]] (La sustitución de Judas, donde se usa el término [[Episkopēn - ἐπισκοπήν]] / obispado, demostrando que el oficio apostólico continúa tras la muerte del titular). [[2 Tim 2,2|2 Timoteo 2,2]] ("Lo que has oído de mí ante muchos testigos, esto encarga a hombres fieles que sean idóneos para enseñar también a otros").
-- **Sustento de los Padres:** San Ireneo de Lyon (c. 130 – c. 202 d.C.) en su obra _Contra las Herejías_ (Libro III, 3, 1), quien desafió a los gnósticos pidiéndoles exhibir la lista de obispos que los conectara con los Apóstoles, y a San Clemente de Roma (m. 99 d.C.) en su _Carta a los Corintios_ (XLII-XLIV), quien en el año 96 d.C. declaró que los Apóstoles instituyeron sucesores previniendo las disputas sobre el ministerio.
+- **En la Biblia:** En [[Hch 1|Hechos 1:20-26]], los Apóstoles buscan quién ocupe el lugar de Judas y usan la palabra [[Episkopēn - ἐπισκοπήν]] (obispado), dejando claro que el cargo no muere con la persona. Pablo confirma esta cadena de transmisión en [[2 Tim 2,2|2 Timoteo 2,2]]: «y cuanto me has oído en presencia de muchos testigos confíalo a hombres fieles, que sean capaces, a su vez, de instruir a otros».
+- **En los Padres:** San Clemente de Roma (en el año 96 d. C., *Carta a los Corintios* XLII-XLIV) explica que los mismos Apóstoles dejaron nombrados sucesores para evitar peleas por el ministerio. Un siglo después, San Ireneo de Lyon (*Contra las Herejías* III, 3, 1) retaba a los herejes gnósticos a mostrar su lista de obispos desde los Apóstoles; como no tenían ninguna, quedaba claro que enseñaban algo nuevo.
 
-### **Obispos / Sacerdocio**
+### Obispos, presbíteros y diáconos desde el principio
 
-- **Sustento Bíblico:** [[Flp 1,1|Filipenses 1,1]] (Mención explícita de obispos y diáconos). [[Tit 1,5|Tito 1,5]] ("Por esta causa te dejé en Creta, para que corrigieses lo deficiente, y establecieses presbíteros por las ciudades"). La jerarquía tripartita (Obispos, Presbíteros, Diáconos) está plenamente definida en las pastorales.
-- **Sustento de los Padres:** Utiliza insistentemente a San Ignacio de Antioquía (c. 35 – c. 108 d.C.) en su _Carta a los Tralianos_ (3, 1), escrita en el año 107 d.C.: "Del mismo modo, que todos respeten a los diáconos como a Jesucristo, tal como deben respetar al obispo, que es una figura del Padre, y a los presbíteros como al concilio de Dios... Sin estos, no se puede hablar de Iglesia".
+- **En la Biblia:** Desde el saludo de [[Flp 1,1|Filipenses 1,1]] ya aparecen mencionados los obispos y diáconos. Además, en [[Tit 1,5|Tito 1,5]], Pablo le recuerda su encargo: «El motivo de haberte dejado en Creta fue para que acabaras de organizar lo que faltaba y establecieras presbíteros en cada ciudad, como yo te ordené». O sea, los tres grados (obispos, presbíteros y diáconos) ya funcionaban desde el siglo I.
+- **En los Padres:** San Ignacio de Antioquía, que fue discípulo de los Apóstoles, escribía en el año 107 d. C. (*Carta a los Tralianos* 3, 1): «Del mismo modo, que todos respeten a los diáconos como a Jesucristo, tal como deben respetar al obispo, que es una figura del Padre, y a los presbíteros como al concilio de Dios... Sin estos, no se puede hablar de Iglesia».
 
-###  **Sagrada Tradición**
+### La Sagrada Tradición vino antes que el Nuevo Testamento
 
-- **Sustento Bíblico:** [[2 Ts 2,15|2 Tesalonicenses 2,15]] ("Así que, hermanos, estad firmes, y retened la doctrina que habéis aprendido, sea por palabra, o por carta nuestra"). [[1 Co 11,2|1 Corintios 11,2]] ("Os alabo, hermanos, porque en todo os acordáis de mí, y retenéis las instrucciones tal como os las entregué").
-- **Argumento contra Sola Scriptura:** La Iglesia existió, se expandió y combatió herejías durante décadas antes de que el canon del Nuevo Testamento fuera escrito y compilado. La Escritura misma es un producto de la Tradición de la Iglesia guiada por el Espíritu Santo.
+- **En la Biblia:** Pablo pide guardar tanto lo escrito como lo transmitido de boca en boca en [[2 Ts 2,15|2 Tesalonicenses 2,15]]: «Así pues, hermanos, manteneos firmes y conservad las tradiciones que habéis aprendido de nosotros, de viva voz o por carta». Lo mismo repite en [[1 Co 11,2|1 Corintios 11,2]]: «Os alabo porque en todas las cosas os acordáis de mí y conserváis las tradiciones tal como os las he transmitido».
+- **Por qué falla la *Sola Scriptura*:** La Iglesia predicó, celebró los sacramentos y frenó errores durante décadas antes de que existiera un Nuevo Testamento completo. De hecho, fue esa misma Tradición guiada por el Espíritu Santo la que definió qué libros formaban parte de la Biblia.
 
-###  **Eucaristía: Presencia Real**
+### La Eucaristía es realmente el Cuerpo y la Sangre de Cristo
 
-- **Sustento Bíblico:** [[Jn 6,53|Juan 6,53-55]] ("De cierto, de cierto os digo: Si no coméis la carne del Hijo del Hombre, y bebéis su sangre, no tenéis vida en vosotros... Porque mi carne es verdadera comida, y mi sangre es verdadera bebida"). [[1 Co 11,27|1 Corintios 11,27-29]] (Donde Pablo afirma que quien come el pan indignamente es "culpable del cuerpo y de la sangre del Señor").
-- **Sustento de los Padres:** Cita a San Justino Mártir (c. 100 – c. 165 d.C.) en su _Apología Primera_ (66), escrita alrededor del año 155 d.C.: "No tomamos estos elementos como pan común ni bebida ordinaria... se nos ha enseñado que el alimento sobre el que se ha pronunciado la acción de gracias... es la carne y la sangre de aquel Jesús que se encarnó".
+- **En la Biblia:** Jesús habla sin rodeos en [[Jn 6,53|Juan 6,53-55]]: «En verdad, en verdad os digo: si no coméis la carne del Hijo del hombre, y no bebéis su sangre, no tenéis vida en vosotros... Porque mi carne es verdadera comida y mi sangre verdadera bebida». Y en [[1 Co 11,27|1 Corintios 11,27-29]], Pablo advierte que quien comulga indignamente se hace «reo del cuerpo y de la sangre del Señor», algo imposible si fuera solo un pedazo de pan.
+- **En los Padres:** Hacia el año 155 d. C., San Justino Mártir (*Apología Primera* 66) les explicaba a los romanos qué hacían los cristianos en misa: «No tomamos estos elementos como pan común ni bebida ordinaria... se nos ha enseñado que el alimento sobre el que se ha pronunciado la acción de gracias... es la carne y la sangre de aquel Jesús que se encarnó».
 
-###  **Sacrificio Eucarístico**
+### La misa como sacrificio, no solo un recuerdo
 
-- **Sustento Bíblico:** [[Mal 1,11|Malaquías 1,11]] (Profecía del Antiguo Testamento sobre la era mesiánica: "en todo lugar se ofrecerá a mi nombre perfume y ofrenda limpia"). [[Lc 22,19|Lucas 22,19]] ("Esto es mi cuerpo, que por vosotros es dado; haced esto en memoria [anamnesis] de mí"). anamnesis en el contexto ritual judío implica una re-presentación sacrificial, no un simple recuerdo mental.
-- **Sustento de los Padres:** Invoca la [[Didaché - Didaje Español]] / [[Didache - Griego - English.pdf]] (compuesta c. 50 – c. 70 d.C.) en su Capítulo 14, el documento cristiano más antiguo fuera del Nuevo Testamento, que describe la reunión dominical y la fracción del pan explícitamente como "vuestro sacrificio, para que vuestro sacrificio sea puro".
+- **En la Biblia:** En [[Mal 1,11|Malaquías 1,11]], Dios anuncia que llegará el día en que «en todo lugar se ofrece a mi Nombre un sacrificio de incienso y una oblación pura». En la Última Cena, Jesús manda: «Esto es mi cuerpo que se entrega por vosotros; haced esto en recuerdo mío» ([[Lc 22,19|Lucas 22,19]]). En el mundo judío, hacer «recuerdo» (*anamnesis*) en un rito no es solo acordarse mentalmente, sino volver a hacer presente el sacrificio.
+- **En los Padres:** La [[Didaché - Didaje Español]] / [[Didache - Griego - English.pdf]] (escrita entre los años 50 y 70 d. C., o sea, cuando aún vivían los Apóstoles) llama directamente «sacrificio» a la reunión del domingo para partir el pan, pidiendo reconciliarse antes «para que vuestro sacrificio sea puro» (capítulo 14).
 
-###  **Bautismo: Regeneración** 
+### El bautismo perdona pecados y nos hace nacer de nuevo
 
-- **Sustento Bíblico:** [[Jn 3,5|Juan 3,5]] ("El que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios"). [[Hch 2,38|Hechos 2,38]] ("Bautícese cada uno de vosotros... para perdón de los pecados"). [[1 Pe 3,21|1 Pedro 3,21]] ("El bautismo que corresponde a esto ahora nos salva").
-- **Sustento de los Padres:** Refiere a San Ireneo de Lyon (c. 130 – c. 202 d.C.) en sus escritos (_Fragmentos_, 34), quien enseñaba que el agua del bautismo purifica el alma y el cuerpo de manera real, rompiendo con el concepto protestante de que el sacramento es únicamente una manifestación simbólica.
+- **En la Biblia:** El bautismo no es un simple trámite externo; Jesús dice en [[Jn 3,5|Juan 3,5]]: «En verdad, en verdad te digo: el que no nazca de agua y de Espíritu no puede entrar en el Reino de Dios». En Pentecostés, Pedro ordena bautizarse «para remisión de vuestros pecados» ([[Hch 2,38|Hechos 2,38]]), y en [[1 Pe 3,21|1 Pedro 3,21]] afirma sin vueltas: «A ésta corresponde ahora el bautismo que os salva».
+- **En los Padres:** San Ireneo de Lyon (*Fragmentos* 34) enseñaba en el siglo II que el agua bautismal limpia de verdad el cuerpo y el alma, muy lejos de la idea moderna de que es solo un símbolo.
 
-###  **Bautismo de Infantes**
+### Por qué se bautiza a los bebés desde los primeros siglos
 
-- **Sustento Bíblico/Tipológico:** [[Col 2,11|Colosenses 2,11-12]] (Donde San Pablo equipara el Bautismo con la "circuncisión de Cristo"). Si la circuncisión de la Antigua Alianza se administraba a bebés a los ocho días de nacidos, el bautismo de la Nueva Alianza mantiene ese carácter inclusivo. [[Hch 16,15|Hechos 16,15]] y [[Hch 16,33|16,33]] (Bautismo de "ella y su casa", y del carcelero de Filipos "con todos los suyos").
-- **Sustento de los Padres:** Se apoya en San Cipriano de Cartago (c. 200 – c. 258 d.C.) en su _Carta a Fido_ (64), escrita en el año 253 d.C., donde determinó en concilio que no se debía negar el bautismo a un niño recién nacido, confirmando que la praxis era universal y apostólica.
+- **En la Biblia:** En [[Col 2,11|Colosenses 2,11-12]], Pablo compara el bautismo con la «circuncisión de Cristo». Como en la Antigua Alianza se circuncidaba a los niños a los ocho días de nacidos para meterlos en el pueblo de Dios, el bautismo hace lo mismo en la Nueva Alianza. Por eso en Hechos se bautizan familias enteras sin excluir a los pequeños: Lidia «ella y los de su casa» ([[Hch 16,15|Hechos 16,15]]) y el carcelero de Filipos «con todos los suyos» ([[Hch 16,33|16,33]]).
+- **En los Padres:** En el año 253 d. C., San Cipriano de Cartago (*Carta a Fido* 64) y todo un concilio de obispos confirmaron que no había que esperar ni ocho días para bautizar a un recién nacido, dejando ver que era una costumbre normal en toda la Iglesia.
 
-###  **Confirmación / Crismación**
+### La Confirmación y la unción con el Espíritu Santo
 
-- **Sustento Bíblico:** [[Hch 8,14|Hechos 8,14-17]] (Donde Pedro y Juan viajan a Samaria para imponer las manos sobre aquellos que ya habían sido bautizados, a fin de que recibieran el Espíritu Santo). [[|Heb 6,2Hebreos 6,2]] (Donde se enumera la "doctrina de bautismos" y la "imposición de manos" como fundamentos elementales de la fe).
-- **Sustento de los Padres:** Cita a San Teófilo de Antioquía (m. c. 183 / 185 d.C.) en su obra _A Autólico_ (I, 12), redactada hacia el año 180 d.C.: "Somos llamados cristianos precisamente porque somos ungidos con el óleo de Dios", demostrando la antigüedad del rito de la unción santa (Crismación).
+- **En la Biblia:** En [[Hch 8,14|Hechos 8,14-17]], los samaritanos ya estaban bautizados, pero Pedro y Juan viajan hasta allá para imponerles las manos y que reciban el Espíritu Santo. Además, [[Heb 6,2|Hebreos 6,2]] pone la «instrucción sobre los bautismos» y la «imposición de manos» como dos pasos básicos y distintos de la fe.
+- **En los Padres:** Alrededor del año 180 d. C., San Teófilo de Antioquía (*A Autólico* I, 12) escribía: «Somos llamados cristianos precisamente porque somos ungidos con el óleo de Dios», mostrando que la unción con aceite sagrado viene desde los inicios.
 
-###  **Confesión / Absolución**
+### La confesión y el poder de perdonar pecados
 
-- **Sustento Bíblico:** [[Jn 20,22|Juan 20,22-23]] ("Sopló, y les dijo: Recibid el Espíritu Santo. A quienes remitiereis los pecados, les son remitidos; y a quienes se los retuviereis, les son retenidos"). [[Stg 5,16|Santiago 5,16]] ("Confesaos vuestras ofensas unos a otros" en el contexto del liderazgo de los ancianos/presbíteros del versículo 14).
-- **Sustento de los Padres:** Acude a San Juan Crisóstomo (c. 347 – c. 407 d.C.) en su tratado _Sobre el Sacerdocio_ (Libro III, 5), escrito alrededor del año 390 d.C.: "A los sacerdotes se les ha dado un poder que Dios no dio ni a los ángeles ni a los arcángeles... Los gobernantes de la tierra tienen el poder de atar los cuerpos, pero el lazo del sacerdote alcanza las almas mismas".
+- **En la Biblia:** Al resucitar, Jesús les da directamente este poder a los Apóstoles en [[Jn 20,22|Juan 20,22-23]]: «Sopló sobre ellos y les dijo: "Recibid el Espíritu Santo. A quienes perdonéis los pecados, les quedan perdonados; a quienes se los retengáis, les quedan retenidos"». Y en [[Stg 5,16|Santiago 5,16]] se nos pide: «Confesaos, pues, mutuamente vuestros pecados», justo después de mandar llamar a los presbíteros de la Iglesia.
+- **En los Padres:** Hacia el año 390 d. C., San Juan Crisóstomo (*Sobre el Sacerdocio* III, 5) resumía así este ministerio: «A los sacerdotes se les ha dado un poder que Dios no dio ni a los ángeles ni a los arcángeles... Los gobernantes de la tierra tienen el poder de atar los cuerpos, pero el lazo del sacerdote alcanza las almas mismas».
 
-###  **Santos / Intercesión**
+### Los santos están vivos y rezan por nosotros
 
-- **Sustento Bíblico:** [[Ap 5,8|Apocalipsis 5:,]] y [[Ap 8,3|8,3-4]] (Donde se muestra explícitamente a los veinticuatro ancianos y a los ángeles ofreciendo copas de oro llenas de incienso, "que son las oraciones de los santos" ante Dios). [[Mc 12,26|Marcos 12,26-27]] ("Dios no es Dios de muertos, sino Dios de vivos").
-- **Sustento Teológico:** Pedirle a un santo en el cielo que ore por nosotros es exactamente lo mismo que pedirle a un hermano de la iglesia local terrenal que ore por nosotros; la muerte física no rompe el Cuerpo de Cristo ([[Rm 8,38|Romanos 8,38-39]]).
+- **En la Biblia:** En el cielo, los santos no están desconectados de nosotros. [[Ap 5,8|Apocalipsis 5:,]] y [[Ap 8,3|8,3-4]] muestran a los ancianos y ángeles presentando ante Dios copas de incienso «que son las oraciones de los santos». Y como recuerda Jesús en [[Mc 12,26|Marcos 12,26-27]], «No es un Dios de muertos, sino de vivos».
+- **En la práctica:** Pedirle a un santo que rece por nosotros es igual que pedirle oración a un amigo de la parroquia; la muerte no rompe la unión dentro del Cuerpo de Cristo ([[Rm 8,38|Romanos 8,38-39]]).
 
-###  **María: Theotokos**
+### Por qué María es Madre de Dios (Theotokos)
 
-- **Sustento Bíblico:** [[Lc 1,43|Lucas 1,43]] (Donde Isabel, llena del Espíritu Santo, exclama: "¿Por qué se me concede esto a mí, que la madre de mi Señor venga a mí?"). En el contexto bíblico y teológico, "Señor" (Kyrios) traduce el Tetragrámaton divino.
-- **Sustento de los Padres:** Defiende las conclusiones ecuménicas del Concilio de Éfeso celebrado en el año 431 d.C. María no es la madre de la Trinidad ni dio origen a la divinidad eterna del Verbo; ella es Theotokos porque la persona que nació de ella en la carne es una sola persona divina: Dios Hijo Jesucristo. Negar esto destruye la Encarnación.
+- **En la Biblia:** Cuando Isabel saluda a María llena del Espíritu Santo en [[Lc 1,43|Lucas 1,43]], le pregunta: «¿De dónde a mí que la madre de mi Señor venga a mí?». En el lenguaje bíblico griego, «Señor» (*Kyrios*) es el título reservado al mismo Dios.
+- **En los Padres:** El Concilio de Éfeso (431 d. C.) definió que María es **Theotokos** (Madre de Dios), no porque haya creado la divinidad eterna del Hijo, sino porque quien nació de ella es una sola persona divina: Jesucristo, Dios hecho hombre. Negar ese título es negar que Jesús sea Dios.
 
-###  **Veneración Mariana / Oración**
+### Honrar a María y pedir su ayuda es bíblico y antiguo
 
-- **Sustento Bíblico:** [[Lc 1,28|Lucas 1,28]] (El saludo del ángel: "¡Salve, muy favorecida! El Señor es contigo"). [[Lc 1,48|Lucas 1,48]] ("Pues he aquí, desde ahora me dirán bienaventurada todas las generaciones").
-- **Sustento de los Padres:** El papiro del siglo III (fechado c. 250 d.C.) que contiene la oración _Sub Tuum Praesidium_ ("Bajo tu amparo nos acogemos, Santa Madre de Dios..."), probando de forma arqueológica y textual que la cristiandad primitiva recurría a la intercesión de María mucho antes de la paz constantiniana.
+- **En la Biblia:** El mismo ángel Gabriel la saluda con veneración en [[Lc 1,28|Lucas 1,28]]: «Alégrate, llena de gracia, el Señor está contigo». Y ella misma profetiza en [[Lc 1,48|Lucas 1,48]] que «desde ahora todas las generaciones me llamarán bienaventurada».
+- **En los Padres:** Se conserva un papiro del siglo III (alrededor del año 250 d. C.) con la oración *Sub Tuum Praesidium* («Bajo tu amparo nos acogemos, Santa Madre de Dios...»), prueba física de que los cristianos ya le pedían ayuda a María siglos antes de Constantino.
 
-###  **Veneración de Iconos / Imágenes**
+### Las imágenes religiosas no son ídolos
 
-- **Sustento Bíblico:** [[Éx 25,18|Éxodo 25:18-20]] (Dios ordena labrar dos querubines de oro para el propiciatorio). [[Nm 21,8|Números 21:8-9]] (La creación de la serpiente de bronce por mandato divino). El error protestante demostrando que la prohibición de [[Éx 20,4|Éxodo 20,4]] es contra los _ídolos_ (falsos dioses), no contra el arte sagrado que eleva la mente hacia el Dios verdadero.
-- **Sustento Teológico:** Se alinea con San Juan Damasceno (c. 675 – c. 749 d.C.) en su obra _Apología contra los Iconoclastas_, escrita hacia el año 730 d.C.: Dado que el Verbo invisible se hizo carne visible ([[Juan 1,14|Juan 1,14]]), Dios santificó la materia. Al venerar el icono, la honra no se queda en la madera ni en la pintura, sino que pasa directamente al prototipo representado.
+- **En la Biblia:** El mismo Dios que prohibió adorar ídolos en [[Éx 20,4|Éxodo 20,4]] mandó esculpir dos querubines de oro sobre el arca en [[Éx 25,18|Éxodo 25:18-20]] y fabricar una serpiente de bronce en [[Nm 21,8|Números 21:8-9]]. Una cosa es adorar un dios falso y otra usar imágenes que apuntan al Dios verdadero.
+- **En la teología cristiana:** Hacia el año 730 d. C., San Juan Damasceno (*Apología contra los Iconoclastas*) explicó que, desde que el Hijo de Dios se hizo carne visible ([[Juan 1,14|Juan 1,14]]), la materia quedó santificada. Al honrar un icono, el cariño no se queda en la madera o la pintura, sino que va dirigido a la persona representada.
 
-###  **Monacato**
+### El celibato y la vida monástica
 
-- **Sustento Bíblico:** [[Mt 19,12|Mateo 19,12]] ("y hay eunucos que se hicieron a sí mismos eunucos por causa del reino de los cielos. El que sea capaz de recibir esto, que lo reciba"). [[1 Co 7,32|1 Corintios 7,32-34]] (Donde Pablo ensalza el celibato voluntario: "El soltero tiene cuidado de las cosas del Señor, de cómo agradar al Señor").
-- **Sustento de los Padres:** La defensa histórica de la vida ascética escrita por San Atanasio de Alejandría (c. 296 – c. 373 d.C.) en su obra _Vida de San Antonio_, redactada alrededor del año 360 d.C., argumentando que el monacato preservó la devoción radical cuando el cristianismo se convirtió en la religión oficial del Imperio.
+- **En la Biblia:** Jesús habla con claridad sobre quienes renuncian al matrimonio por el Reino en [[Mt 19,12|Mateo 19,12]]: «...y hay eunucos que se hicieron tales a sí mismos por el Reino de los Cielos. Quien pueda entender, que entienda». Pablo también lo recomienda en [[1 Co 7,32|1 Corintios 7,32-34]]: «El no casado se preocupa de las cosas del Señor, de cómo agradar al Señor».
+- **En los Padres:** Hacia el año 360 d. C., San Atanasio de Alejandría escribió la *Vida de San Antonio*, mostrando cómo los monjes mantuvieron viva una entrega radical a Cristo cuando el cristianismo se volvió cómodo tras volverse legal en el Imperio.
 
-###  **Autoridad Visible de la Iglesia**
+### La Iglesia tiene una autoridad visible para resolver dudas
 
-- **Sustento Bíblico:** [[Mt 18,17|Mateo 18,17]] ("Y si no los oyere a ellos, dilo a la iglesia; y si no oyere a la iglesia, tenle por gentil y publicano"). [[1 Tim 3,15|1 Timoteo 3:15]] ("la iglesia del Dios viviente, columna y baluarte de la verdad").
-- **El Argumento del Caos Protestantismo:** El ejemplo del Concilio de Jerusalén en [[Hch 15|Hechos 15]]. Cuando surgió una disputa doctrinal, no se dejó a la libre interpretación individual de cada cristiano; los Apóstoles y los ancianos se reunieron con autoridad visible, emitieron un decreto dogmático guiados por el Espíritu Santo ("Nos ha parecido bien al Espíritu Santo y a nosotros") y los fieles se sometieron a él para mantener la unidad visible.
+- **En la Biblia:** Jesús deja una autoridad concreta para resolver conflictos en [[Mt 18,17|Mateo 18,17]]: «Si les desoye a ellos, díselo a la comunidad. Y si hasta a la comunidad desoye, sea para ti como el gentil y el publicano». Y Pablo llama a la Iglesia «columna y fundamento de la verdad» ([[1 Tim 3,15|1 Timoteo 3:15]]).
+- **El ejemplo del Concilio de Jerusalén:** En [[Hch 15|Hechos 15]], cuando surgió una discusión fuerte sobre la Ley, no se dejó que cada quien interpretara la Biblia por su cuenta. Los Apóstoles y presbíteros se reunieron, decidieron con autoridad («Que hemos decidido el Espíritu Santo y nosotros...») y toda la Iglesia obedeció para conservar la unidad.
 
 Idea basada en esta imagen
 
