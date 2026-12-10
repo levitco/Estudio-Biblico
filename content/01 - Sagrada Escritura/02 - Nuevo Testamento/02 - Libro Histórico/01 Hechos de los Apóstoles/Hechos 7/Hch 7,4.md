@@ -1,0 +1,1 @@
+"4 Entonces salió de la tierra de los caldeos y se estableció en Jarán. Y después de morir su padre, Dios le hizo emigrar de allí a esta tierra que vosotros habitáis ahora." [[Hch 7,5]]

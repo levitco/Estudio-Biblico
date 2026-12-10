@@ -1,0 +1,1 @@
+"1 El sumo sacerdote preguntó: "¿Es así?"" [[Hch 7,2]]

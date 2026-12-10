@@ -1,0 +1,1 @@
+"5 Y no le dio en ella en heredad ni la huella de un pie; sino que prometió dársela en posesión a él y a su descendencia después de él, aunque no tenía ningún hijo." [[Hch 7,6]]

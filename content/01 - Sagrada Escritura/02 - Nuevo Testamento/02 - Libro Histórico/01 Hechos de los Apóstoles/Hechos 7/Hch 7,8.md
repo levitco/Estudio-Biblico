@@ -1,0 +1,1 @@
+"8 Le dio, además, la alianza de la circuncisión; y así, habiendo engendrado a Isaac, Abrahán le circuncidó el octavo día, y lo mismo Isaac a Jacob, y Jacob a los doce patriarcas." [[Hch 7,9]]

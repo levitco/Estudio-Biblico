@@ -1,0 +1,1 @@
+"9 "Los patriarcas, por envidia, vendieron a José con destino a Egipto. Pero Dios estaba con él" [[Hch 7,10]]

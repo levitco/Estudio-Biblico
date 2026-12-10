@@ -1,0 +1,1 @@
+"7 Pero yo juzgaré - dijo Dios - a la nación a la que sirvan como esclavos, y después saldrán y me darán culto en este mismo lugar." [[Hch 7,8]]

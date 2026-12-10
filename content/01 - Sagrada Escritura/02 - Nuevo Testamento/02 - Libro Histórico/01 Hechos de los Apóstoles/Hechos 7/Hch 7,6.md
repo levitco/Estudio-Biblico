@@ -1,0 +1,1 @@
+"6 Dios habló así: Tus descendientes residirán como forasteros en tierra extraña y les esclavizarán y les maltratarán durante cuatrocientos años." [[Hch 7,7]]

@@ -1,0 +1,1 @@
+"3 y le dijo: Sal de tu tierra y de tu parentela y vete a la tierra que yo te muestre." [[Hch 7,4]]

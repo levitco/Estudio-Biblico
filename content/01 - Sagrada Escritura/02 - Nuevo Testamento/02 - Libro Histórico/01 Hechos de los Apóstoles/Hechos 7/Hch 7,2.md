@@ -1,0 +1,1 @@
+"2 Él respondió: "Hermanos y padres, escuchad. El Dios de la gloria se apareció a nuestro padre Abrahán cuando estaba en Mesopotamia, antes de que se estableciese en Jarán" [[Hch 7,3]]
